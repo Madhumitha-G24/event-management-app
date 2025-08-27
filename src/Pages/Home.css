@@ -1,0 +1,46 @@
+.home-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.home-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  color: #fff;
+  max-width: 500px;
+  width: 90%;
+}
+
+.home-card h1 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.home-card p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+.home-card button {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home-card button:hover {
+  background: #ff3b3b;
+  transform: scale(1.05);
+}
